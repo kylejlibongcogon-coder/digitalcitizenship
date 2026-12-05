@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Citizenship Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Digital Citizenship Quiz</h1>
+    <p>Digital Citizenship and Responsible Social Media Use</p>
+  </header>
+  <nav class="help-nav" aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="content.html">Main Content</a>
+    <a href="tips.html">Safety Tips</a>
+    <a href="quiz.html" class="active" aria-current="page">Quiz</a>
+    <a href="help.html">Help &amp; Contacts</a>
+  </nav>
+
+  <main>
+    <section class="panel settings" id="settings-panel">
+      <h2>Quiz Settings</h2>
+      <label for="difficulty">Choose difficulty:</label>
+      <select id="difficulty">
+        <option value="easy">Easy — 10 questions, 50% to pass</option>
+        <option value="medium">Medium — 20 questions, 60% to pass</option>
+        <option value="hard">Hard — 30 questions, 70% to pass</option>
+        <option value="expert">Expert — 50 questions, 80% to pass</option>
+      </select>
+
+      <label for="question-limit">Number of questions:</label>
+      <select id="question-limit">
+        <option value="auto">Use difficulty default</option>
+        <option value="5">5 questions</option>
+        <option value="10">10 questions</option>
+        <option value="20">20 questions</option>
+        <option value="30">30 questions</option>
+        <option value="50">50 questions</option>
+      </select>
+      <p class="small">Questions and answer choices are randomized each attempt.</p>
+      <button class="primary" id="start-button" type="button">Start Quiz</button>
+    </section>
+
+    <section class="panel" id="quiz-panel" hidden>
+      <div class="topline">
+        <span id="question-count">Question 1</span>
+        <span id="score-count">Score: 0</span>
+      </div>
+      <div class="progress"><div class="progress-bar" id="progress-bar"></div></div>
+      <h2 id="question">Loading question...</h2>
+      <div class="answers" id="answers"></div>
+      <p id="feedback" aria-live="polite"></p>
+      <div class="controls">
+        <button class="primary" id="next-button" type="button" disabled>Next question</button>
+      </div>
+    </section>
+
+    <section class="panel result" id="result-panel" hidden>
+      <h2>Quiz completed!</h2>
+      <p>Your final score:</p>
+      <div class="score" id="final-score">0 / 0</div>
+      <h3 id="result-message"></h3>
+      <p id="result-detail"></p>
+      <button class="primary" id="restart-button" type="button">Choose settings / Play again</button>
+    </section>
+
+  </main>
+  <script src="script.js" defer></script>
+  <footer class="site-footer">
+        <p>Digital Citizenship and Responsible Social Media Use</p>
+        <p>Learn responsibly. Share respectfully. Stay safe online.</p>
+    </footer>
+</body>
+</html>

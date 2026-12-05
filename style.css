@@ -1,0 +1,595 @@
+/* ================================
+GENERAL STYLES
+================================ */
+
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #EAF4E2;
+color: #294B2E;
+}
+
+* {
+box-sizing: border-box;
+}
+
+/* ================================
+HEADER
+================================ */
+
+header {
+background: #294B2E;
+color: white;
+text-align: center;
+padding: 28px 16px;
+}
+
+header h1 {
+margin: 0 0 8px;
+}
+
+header p {
+margin: 0;
+}
+
+/* ================================
+MAIN QUIZ LAYOUT
+================================ */
+
+main {
+width: 90%;
+max-width: 760px;
+margin: 28px auto;
+}
+
+.panel {
+background: white;
+padding: 26px;
+border-radius: 16px;
+box-shadow: 0 6px 20px rgba(41, 75, 46, 0.10);
+}
+
+/* ================================
+QUIZ PROGRESS
+================================ */
+
+.topline {
+display: flex;
+justify-content: space-between;
+color: #607663;
+}
+
+.progress {
+height: 9px;
+background: #DDE9D7;
+border-radius: 20px;
+overflow: hidden;
+margin: 14px 0 24px;
+}
+
+.progress-bar {
+height: 100%;
+width: 0;
+background: #7FA77A;
+}
+
+/* ================================
+QUIZ ANSWERS
+================================ */
+
+.answers {
+display: grid;
+gap: 12px;
+margin: 22px 0;
+}
+
+.answer {
+padding: 14px 16px;
+text-align: left;
+background: #F5F9F2;
+border: 2px solid #D5E3CE;
+border-radius: 10px;
+cursor: pointer;
+font-size: 1rem;
+color: #294B2E;
+}
+
+.answer:hover {
+border-color: #7FA77A;
+background: #EAF4E2;
+}
+
+.answer.correct {
+background: #E4F3E4;
+border-color: #5B9B63;
+}
+
+.answer.incorrect {
+background: #FFF0EF;
+border-color: #D94A45;
+}
+
+/* ================================
+QUIZ FEEDBACK AND CONTROLS
+================================ */
+
+#feedback {
+min-height: 28px;
+font-weight: bold;
+}
+
+.controls {
+display: flex;
+justify-content: flex-end;
+margin-top: 18px;
+}
+
+/* ================================
+BUTTONS
+================================ */
+
+button.primary {
+background: #557D50;
+color: white;
+border: none;
+padding: 12px 22px;
+border-radius: 9px;
+cursor: pointer;
+font-size: 1rem;
+}
+
+button.primary:hover {
+background: #294B2E;
+}
+
+button:disabled {
+opacity: 0.5;
+cursor: not-allowed;
+}
+
+/* ================================
+QUIZ RESULTS
+================================ */
+
+.result {
+text-align: center;
+}
+
+.score {
+font-size: 2.5rem;
+font-weight: bold;
+color: #557D50;
+margin: 18px 0;
+}
+
+.small {
+color: #718373;
+font-size: 0.9rem;
+}
+
+/* ================================
+QUIZ SETTINGS
+================================ */
+
+.settings {
+display: grid;
+gap: 12px;
+}
+
+.settings label {
+font-weight: bold;
+}
+
+.settings select {
+width: 100%;
+padding: 12px;
+border: 2px solid #D5E3CE;
+border-radius: 9px;
+background: white;
+font-size: 1rem;
+}
+
+#start-button {
+justify-self: start;
+}
+
+/* Ensure hidden quiz sections stay hidden */
+
+[hidden] {
+display: none !important;
+}
+
+/* =================================
+HELP AND CONTACTS PAGE
+================================= */
+
+/* Navigation */
+
+.help-nav {
+display: flex;
+justify-content: center;
+gap: 15px;
+padding: 16px;
+background: white;
+border-bottom: 1px solid #D5E3CE;
+}
+
+.help-nav a {
+text-decoration: none;
+color: #294B2E;
+background: #F5F9F2;
+padding: 10px 20px;
+border-radius: 999px;
+border: 1px solid #D5E3CE;
+font-weight: bold;
+transition: 0.2s;
+}
+
+.help-nav a:hover,
+.help-nav a.active {
+background: #557D50;
+color: white;
+border-color: #557D50;
+}
+
+/* Help page container */
+
+.help-main {
+width: 90%;
+max-width: 900px;
+margin: 30px auto;
+}
+
+/* Introduction section */
+
+.help-hero {
+background: #294B2E;
+color: white;
+padding: 35px;
+border-radius: 16px;
+text-align: center;
+margin-bottom: 30px;
+}
+
+.help-hero h2 {
+margin-top: 0;
+font-size: 1.8rem;
+}
+
+.help-hero p {
+line-height: 1.7;
+max-width: 650px;
+margin: auto;
+}
+
+/* Help content sections */
+
+.help-section {
+background: white;
+padding: 26px;
+border-radius: 16px;
+box-shadow: 0 6px 20px rgba(41, 75, 46, 0.08);
+margin-bottom: 25px;
+}
+
+.help-section h2 {
+color: #294B2E;
+margin-top: 0;
+margin-bottom: 20px;
+}
+
+/* Instructions cards */
+
+.help-card {
+background: #F5F9F2;
+border: 1px solid #D5E3CE;
+border-radius: 12px;
+padding: 18px;
+margin-bottom: 14px;
+}
+
+.help-card h3 {
+color: #557D50;
+margin-top: 0;
+}
+
+.help-card p {
+line-height: 1.6;
+color: #607663;
+}
+
+/* Frequently asked questions */
+
+.faq-item {
+padding: 16px 0;
+border-bottom: 1px solid #E2EBDD;
+}
+
+.faq-item:last-child {
+border-bottom: none;
+}
+
+.faq-item h3 {
+color: #557D50;
+margin-bottom: 8px;
+}
+
+.faq-item p {
+line-height: 1.6;
+color: #607663;
+}
+
+/* Contact information */
+
+.contact-card {
+background: #EAF4E2;
+border: 1px solid #C8DCC0;
+border-radius: 12px;
+padding: 22px;
+margin-top: 20px;
+}
+
+.contact-card h3 {
+color: #294B2E;
+margin-top: 0;
+}
+
+.contact-card p {
+line-height: 1.6;
+}
+
+.contact-card a {
+color: #557D50;
+font-weight: bold;
+}
+
+.contact-note {
+color: #718373;
+font-size: 0.9rem;
+margin-top: 15px;
+}
+
+/* Feedback button */
+
+.feedback-button {
+display: inline-block;
+background: #557D50;
+color: white;
+text-decoration: none;
+padding: 12px 22px;
+border-radius: 9px;
+margin-top: 10px;
+transition: 0.2s;
+}
+
+.feedback-button:hover {
+background: #294B2E;
+}
+
+/* Help page footer */
+
+.help-footer {
+background: #294B2E;
+color: white;
+text-align: center;
+padding: 25px 15px;
+margin-top: 40px;
+}
+
+.help-footer p {
+margin: 8px 0;
+}
+
+/* =================================
+RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 600px) {
+
+.help-main {
+    width: 94%;
+}
+
+.help-hero,
+.help-section {
+    padding: 20px;
+}
+
+.help-nav {
+    flex-wrap: wrap;
+}
+
+.help-hero h2 {
+    font-size: 1.5rem;
+}
+
+.topline {
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+}
+
+/* =================================
+SHARED SITE PAGES
+================================= */
+
+.site-main {
+width: min(92%, 1000px);
+max-width: 1000px;
+margin: 30px auto;
+}
+
+.site-main .panel {
+margin-bottom: 24px;
+}
+
+.home-hero {
+background: linear-gradient(135deg, #294B2E, #7FA77A);
+color: #fff;
+padding: clamp(25px, 5vw, 48px);
+border-radius: 18px;
+text-align: center;
+margin-bottom: 26px;
+box-shadow: 0 8px 22px rgba(41, 75, 46, 0.15);
+}
+
+.home-hero h2 {
+font-size: clamp(1.7rem, 4vw, 2.5rem);
+margin: 8px auto 14px;
+max-width: 760px;
+}
+
+.home-hero p {
+line-height: 1.75;
+max-width: 760px;
+margin: 0 auto;
+}
+
+.eyebrow {
+text-transform: uppercase;
+letter-spacing: .12em;
+font-size: .8rem;
+font-weight: bold;
+opacity: .9;
+}
+
+.hero-actions {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 12px;
+margin-top: 24px;
+}
+
+.button {
+display: inline-block;
+text-decoration: none;
+background: #557D50;
+color: white;
+padding: 12px 20px;
+border-radius: 9px;
+font-weight: bold;
+margin-top: 12px;
+transition: background .2s, transform .2s;
+}
+
+.home-hero .button {
+background: white;
+color: #294B2E;
+}
+
+.button:hover {
+background: #294B2E;
+color: white;
+transform: translateY(-1px);
+}
+
+.home-hero .button:hover {
+background: #EAF4E2;
+color: #294B2E;
+}
+
+.button-secondary {
+background: transparent !important;
+color: white !important;
+border: 1px solid rgba(255,255,255,.75);
+}
+
+.compact-hero {
+padding: 30px;
+}
+
+.objective-list {
+padding-left: 24px;
+}
+
+.objective-list li,
+.site-main li {
+line-height: 1.75;
+margin-bottom: 7px;
+}
+
+.overview-grid,
+.lesson-grid,
+.do-dont-grid {
+display: grid;
+grid-template-columns: repeat(3, minmax(0, 1fr));
+gap: 16px;
+margin-top: 18px;
+}
+
+.overview-card,
+.lesson-card {
+background: #F5F9F2;
+border: 1px solid #D5E3CE;
+border-radius: 12px;
+padding: 18px;
+}
+
+.overview-card h3,
+.lesson-card h3 {
+margin-top: 0;
+color: #557D50;
+}
+
+.overview-card p,
+.lesson-card p {
+line-height: 1.65;
+}
+
+.overview-card a {
+color: #557D50;
+font-weight: bold;
+}
+
+.lesson-grid {
+grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.do-dont-grid {
+grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.site-main p {
+line-height: 1.75;
+}
+
+.site-footer {
+background: #294B2E;
+color: white;
+text-align: center;
+padding: 24px 15px;
+margin-top: 42px;
+}
+
+.site-footer p {
+margin: 7px 0;
+}
+
+@media (max-width: 700px) {
+
+.overview-grid,
+.lesson-grid,
+.do-dont-grid {
+    grid-template-columns: 1fr;
+}
+
+.site-main {
+    width: 94%;
+}
+
+.home-hero {
+    padding: 25px 18px;
+}
+
+.hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.hero-actions .button {
+    text-align: center;
+}
+
+}
